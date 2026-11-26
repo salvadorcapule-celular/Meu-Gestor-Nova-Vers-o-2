@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Meu Gestor",
+  "name": "Meu Gestor de Negócios",
   "short_name": "Meu Gestor",
-  "description": "Aplicação de gestão comercial, vendas, stock, clientes e relatórios.",
+  "description": "Gestão comercial offline — Meu Gestor V8.7.5",
   "lang": "pt-AO",
   "start_url": "./",
   "scope": "./",
@@ -10,11 +10,6 @@
   "orientation": "any",
   "background_color": "#f3f6f9",
   "theme_color": "#123b5d",
-  "categories": [
-    "business",
-    "productivity"
-  ],
-  "prefer_related_applications": false,
   "icons": [
     {
       "src": "./assets/icons/icon-192.png",
@@ -25,18 +20,6 @@
     {
       "src": "./assets/icons/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./assets/icons/icon-512-maskable.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    },
-    {
-      "src": "./assets/icons/apple-touch-icon.png",
-      "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
     }
